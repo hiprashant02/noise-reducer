@@ -1,0 +1,43 @@
+:root {
+  --ink: #15171f;
+  --subtle: #5b5e6b;
+  --accent: #2d4bd8;
+  --card: rgba(255, 255, 255, 0.78);
+  --line: rgba(21, 23, 31, 0.1);
+  --bg: linear-gradient(160deg, #eef0fb 0%, #f7f4f2 55%, #f6ece8 100%);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #f2f3f7;
+    --subtle: #bec1ca;
+    --accent: #8ea2ff;
+    --card: rgba(36, 39, 52, 0.82);
+    --line: rgba(255, 255, 255, 0.12);
+    --bg: linear-gradient(160deg, #141726 0%, #1b1d27 60%, #201b22 100%);
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); background-attachment: fixed; min-height: 100%; }
+body {
+  margin: 0; color: var(--ink);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header img { width: 44px; height: 44px; border-radius: 10px; }
+header a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 19px; }
+nav { margin-left: auto; display: flex; gap: 16px; font-size: 15px; }
+nav a { color: var(--subtle); font-weight: 500; }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 6px; font-weight: 600; }
+h1 span { color: var(--subtle); font-weight: 400; display: block; }
+h2 { font-size: 20px; margin: 28px 0 8px; }
+.updated { color: var(--subtle); font-size: 14px; margin: 0 0 24px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 8px 22px 18px; margin: 18px 0; backdrop-filter: blur(20px); }
+a { color: var(--accent); }
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+.button { display: inline-block; background: var(--ink); color: var(--card); padding: 12px 22px; border-radius: 999px; text-decoration: none; font-weight: 600; margin: 8px 0; }
+@media (prefers-color-scheme: dark) { .button { color: #15171f; } }
+footer { color: var(--subtle); font-size: 14px; margin-top: 40px; }
+@media (max-width: 520px) { nav { gap: 12px; font-size: 14px; } h1 { font-size: 28px; } }
